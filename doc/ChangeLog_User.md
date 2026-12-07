@@ -8,7 +8,14 @@ Please also
 review [Upcoming changes](https://gitlab.com/joshua.tee/wxl23/-/blob/master/doc/UPCOMING_CHANGES.md)
 impacting all or some users.
 
-## 56002 2026_11_07 (BETA)
+## 56004 2026_12_05 BETA
+
+* fix: (images corrected, text being worked on) SPC Convective Outlooks Day 4-8 after SPC made
+  changes **SCN26-95 Updated: Initiation of a
+  2130 UTC Issuance of the Day 4-8 Convective Outlook, Issued by the NWS Storm Prediction Center:
+  Effective on or about December 1, 2026**
+
+## 56002 2026_11_09
 
 * fix: handle bad input in nexrad wpc fronts (try #2)
 * fix: [NCEP Models major changes](https://mag.ncep.noaa.gov/version_updates.php)

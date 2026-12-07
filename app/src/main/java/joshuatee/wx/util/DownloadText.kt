@@ -347,7 +347,8 @@ object DownloadText {
                         }
 
                         "SWOD48" -> {
-                            val url = "https://www.spc.noaa.gov/products/exper/day4-8/"
+//                            val url = "https://www.spc.noaa.gov/products/exper/day4-8/"
+                            val url = "https://www.spc.noaa.gov/products/outlook/day48otlk.html"
                             val html = url.getHtmlWithNewLine()
                             text = UtilityString.extractPreLsr(html).removeLineBreaks().removeHtml()
                         }

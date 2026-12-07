@@ -2,9 +2,38 @@
 
 # Developer ChangeLog
 
-## 56003 2026_11_07
+## 56006 2026_12_05
 
-*
+* 
+
+## 56005 2026_12_05
+
+* ref: cleanup unused ncep
+* fix: SPC Convective Outlooks Day 4-8 text
+
+## 56004 2026_12_05
+
+* fix: SPC Convective Outlooks Day 4-8 after SPC made changes **SCN26-95 Updated: Initiation of a
+  2130 UTC Issuance of the Day 4-8 Convective Outlook, Issued by the NWS Storm Prediction Center:
+  Effective on or about December 1, 2026**
+
+## 56003 2026_12_04
+
+* fix: SPC Convective Outlooks Day 4-8 after SPC made changes **SCN26-95 Updated: Initiation of a
+  2130 UTC Issuance of the Day 4-8 Convective Outlook, Issued by the NWS Storm Prediction Center:
+  Effective on or about December 1, 2026**
+* lib/tool updates
+
+```
+-    implementation 'androidx.lifecycle:lifecycle-viewmodel-ktx:2.11.0'
++    implementation 'androidx.lifecycle:lifecycle-viewmodel-ktx:2.11.1'
+
+-    id 'com.android.application' version '9.5.1' apply false
++    id 'com.android.application' version '9.5.3' apply false
+
+-distributionUrl=https\://services.gradle.org/distributions/gradle-9.8.2-all.zip
++distributionUrl=https\://services.gradle.org/distributions/gradle-9.9.1-all.zip
+```
 
 ## 56002 2026_11_07
 

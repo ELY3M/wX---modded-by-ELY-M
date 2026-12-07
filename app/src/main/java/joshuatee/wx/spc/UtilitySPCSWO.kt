@@ -58,7 +58,8 @@ internal object UtilitySpcSwo {
         val imgUrls = mutableListOf<String>()
         if (day == "4-8" || day == "48" || day == "4") {
             (4..8).forEach {
-                imgUrls.add("${GlobalVariables.NWS_SPC_WEBSITE_PREFIX}/products/exper/day4-8/day" + it.toString() + "prob.gif")
+//                imgUrls.add("${GlobalVariables.NWS_SPC_WEBSITE_PREFIX}/products/exper/day4-8/day" + it.toString() + "prob.gif")
+                imgUrls.add("${GlobalVariables.NWS_SPC_WEBSITE_PREFIX}/products/outlook/day" + it.toString() + "prob.png")
             }
             return imgUrls.map { it.getImage() }
         } else {
@@ -91,7 +92,8 @@ internal object UtilitySpcSwo {
 
     fun getUrls(day: String): List<String> {
         if (day == "4-8" || day == "48" || day == "4") {
-            return (4..8).map { "${GlobalVariables.NWS_SPC_WEBSITE_PREFIX}/products/exper/day4-8/day" + it.toString() + "prob.gif" }
+//            return (4..8).map { "${GlobalVariables.NWS_SPC_WEBSITE_PREFIX}/products/exper/day4-8/day" + it.toString() + "prob.gif" }
+            return (4..8).map { "${GlobalVariables.NWS_SPC_WEBSITE_PREFIX}/products/outlook/day" + it.toString() + "prob.png" }
         } else {
             val html =
                 ("${GlobalVariables.NWS_SPC_WEBSITE_PREFIX}/products/outlook/day" + day + "otlk.html").getHtml()
@@ -119,5 +121,8 @@ internal object UtilitySpcSwo {
     }
 
     fun getImageUrlsDays48(day: String): String =
-        GlobalVariables.NWS_SPC_WEBSITE_PREFIX + "/products/exper/day4-8/day" + day + "prob.gif"
+        GlobalVariables.NWS_SPC_WEBSITE_PREFIX + "/products/outlook/day" + day + "prob.png"
+
+//    fun getImageUrlsDays48(day: String): String =
+//        GlobalVariables.NWS_SPC_WEBSITE_PREFIX + "/products/exper/day4-8/day" + day + "prob.gif"
 }
