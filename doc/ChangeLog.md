@@ -2,9 +2,14 @@
 
 # Developer ChangeLog
 
-## 56006 2026_12_05
+## 56006 2026_12_10
 
-* 
+* lib/tool update
+
+```
+-distributionUrl=https\://services.gradle.org/distributions/gradle-9.9.1-all.zip
++distributionUrl=https\://services.gradle.org/distributions/gradle-9.9.3-all.zip
+```
 
 ## 56005 2026_12_05
 

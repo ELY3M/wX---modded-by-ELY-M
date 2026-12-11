@@ -8,7 +8,7 @@ Please also
 review [Upcoming changes](https://gitlab.com/joshua.tee/wxl23/-/blob/master/doc/UPCOMING_CHANGES.md)
 impacting all or some users.
 
-## 56004 2026_12_05 BETA
+## 56005 2026_12_07
 
 * fix: (images corrected, text being worked on) SPC Convective Outlooks Day 4-8 after SPC made
   changes **SCN26-95 Updated: Initiation of a
