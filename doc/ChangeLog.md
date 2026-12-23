@@ -2,13 +2,30 @@
 
 # Developer ChangeLog
 
-## 56006 2026_12_10
+## 56007 2026_12_23
 
-* lib/tool update
+*
+
+## 56006 2026_12_23
+
+* fix: dex optimization
+
+```
+-            shrinkResources = false
+-            minifyEnabled = false
++            shrinkResources = true
++            minifyEnabled = true
+
+```
+
+* feat: lib/tool update
 
 ```
 -distributionUrl=https\://services.gradle.org/distributions/gradle-9.9.1-all.zip
-+distributionUrl=https\://services.gradle.org/distributions/gradle-9.9.3-all.zip
++distributionUrl=https\://services.gradle.org/distributions/gradle-9.9.4-all.zip
+
+-    implementation 'androidx.core:core-ktx:1.19.1'
++    implementation 'androidx.core:core-ktx:1.20.0'
 ```
 
 ## 56005 2026_12_05
